@@ -1,0 +1,35 @@
+# Dependency directories
+node_modules/
+jspm_packages/
+
+# Debug logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+logs
+*.log
+
+# Operating System files
+.DS_Store
+Thumbs.db
+
+# IDEs and Editors
+.visualstudio/
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Project specific
+# Pasta onde as imagens baixadas serão salvas (geralmente não queremos versionar 
+# as imagens baixadas de teste, apenas a estrutura do código)
+/images/*
+!/images/.gitkeep
+
+# Build files (caso use TypeScript futuramente)
+dist/
+build/
+
+# Environment variables (importante se usar chaves de API depois)
+.env
+.env.local
