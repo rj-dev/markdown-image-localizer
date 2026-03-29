@@ -1,5 +1,7 @@
 # Markdown Image Localizer (MIL) 📸
 
+![CI Status](https://github.com/rj-dev/markdown-image-localizer/actions/workflows/ci.yml/badge.svg)
+
 A CLI tool to automatically download remote images from Markdown files and update their paths locally.
 
 ### Why?
